@@ -1,7 +1,9 @@
 {
-  "last_run_at": "2026-12-15T11:28:31+00:00",
+  "last_run_at": "2026-12-16T05:57:32+00:00",
   "feeds_checked": 6,
-  "items_seen": 215,
-  "new_items": 18,
-  "failures": []
+  "items_seen": 200,
+  "new_items": 9,
+  "failures": [
+    "YouTube: UCOCtiyIH-Dt00Ntv-WqPgfw (全球): 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCOCtiyIH-Dt00Ntv-WqPgfw"
+  ]
 }
