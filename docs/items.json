@@ -42,7 +42,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-12-21T18:58:47+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7407b6c4a2208d333b72a211",
@@ -132,7 +132,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-12-25T17:46:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "30a778c085c8560fdcd3990e",
@@ -162,7 +162,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "adbcfcc2a8a13ba26e5cc90a",
@@ -237,7 +237,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c49b19425eab22d5e878d120",
@@ -252,7 +252,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "f343f1679f093fb066d433f4",
@@ -267,7 +267,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "25df2914203cfaa9d6adcf00",
@@ -612,7 +612,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-20T04:06:14+00:00",
-    "last_checked_at": "2026-12-25T17:46:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "88db49cf33005a5261a55b3b",
@@ -1214,7 +1214,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "30de4c639aa21fb73efaa2de",
@@ -1245,7 +1245,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "42be1470f22e59454abf0eea",
@@ -1260,7 +1260,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "2714dc332c1b1f04243c5f09",
@@ -1290,7 +1290,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "af466bf4f61c9ede910ab081",
@@ -1305,7 +1305,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "55e32e819629671d749482b9",
@@ -1320,7 +1320,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "dff98ab5b0ace58c5a01e186",
@@ -1335,7 +1335,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3b4db14eaf0d3659ba1f3165",
@@ -1350,7 +1350,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5c9266c46a9921025489e270",
@@ -1365,7 +1365,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4d3051ab26239b9360f7ef40",
@@ -1380,7 +1380,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e94a49f9bb7810e135e5eec0",
@@ -1395,7 +1395,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5799467651db748842ad3547",
@@ -1410,7 +1410,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-11-06T18:25:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b3263b2e308f4e7131f27dbf",
@@ -1530,7 +1530,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b5bc77bacd05ee2e57383b33",
@@ -1890,7 +1890,7 @@
     ],
     "first_seen_at": "2026-11-06T18:25:52+00:00",
     "last_changed_at": "2026-12-24T10:38:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "14e055eb6c29f97e423b825a",
@@ -2670,7 +2670,7 @@
     ],
     "first_seen_at": "2026-11-06T18:56:43+00:00",
     "last_changed_at": "2026-11-22T05:09:57+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "f3c493d24719e16ab9a89a12",
@@ -2940,7 +2940,7 @@
     ],
     "first_seen_at": "2026-11-06T19:28:25+00:00",
     "last_changed_at": "2026-11-06T19:28:25+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7fe5db773242751ee3ddd27d",
@@ -3828,7 +3828,7 @@
     ],
     "first_seen_at": "2026-11-07T05:56:46+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "8893dfbe9e51034e3ab9dffd",
@@ -4268,7 +4268,7 @@
     ],
     "first_seen_at": "2026-11-07T10:52:50+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e01a8d4fea961749282c214b",
@@ -4418,7 +4418,7 @@
     ],
     "first_seen_at": "2026-11-07T13:02:28+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "011decf5efaeec1c4ff98b22",
@@ -5219,7 +5219,7 @@
     ],
     "first_seen_at": "2026-11-08T08:14:05+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b1256bec0dc8488468d33986",
@@ -5445,7 +5445,7 @@
     ],
     "first_seen_at": "2026-11-08T15:47:15+00:00",
     "last_changed_at": "2026-11-08T15:47:15+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "73ee3ee21a07d363fc1b68be",
@@ -6016,7 +6016,7 @@
     ],
     "first_seen_at": "2026-11-09T09:23:05+00:00",
     "last_changed_at": "2026-11-09T09:23:05+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "335899016e8297f662bda1a3",
@@ -6188,7 +6188,7 @@
     ],
     "first_seen_at": "2026-11-09T11:08:16+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "285ddce859e38135a0db7b0a",
@@ -6383,7 +6383,7 @@
     ],
     "first_seen_at": "2026-11-09T12:06:45+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "cc6283bad394d1b3445b241c",
@@ -6758,7 +6758,7 @@
     ],
     "first_seen_at": "2026-11-09T21:01:04+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "8b80c68aaebfae6c8d0ea999",
@@ -6773,7 +6773,7 @@
     ],
     "first_seen_at": "2026-11-09T21:01:04+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "17ad6f2e63f6132b056a545c",
@@ -6803,7 +6803,7 @@
     ],
     "first_seen_at": "2026-11-09T23:50:01+00:00",
     "last_changed_at": "2026-11-09T23:50:01+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "2dd00cccb56d1bb91f7d3935",
@@ -7456,7 +7456,7 @@
     ],
     "first_seen_at": "2026-11-10T17:02:16+00:00",
     "last_changed_at": "2026-12-17T13:07:32+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7482d75e1fc802536aa1cbce",
@@ -7727,7 +7727,7 @@
     ],
     "first_seen_at": "2026-11-10T20:56:11+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c202c4b202a9caf31926e628",
@@ -7937,7 +7937,7 @@
     ],
     "first_seen_at": "2026-11-11T01:17:39+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "46ee0939059e822f45148b03",
@@ -7998,7 +7998,7 @@
     ],
     "first_seen_at": "2026-11-11T02:59:42+00:00",
     "last_changed_at": "2026-11-11T02:59:42+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e60337b9dbc0e175beaf13eb",
@@ -8144,13 +8144,13 @@
     "title": "Gakuran Codes (December 2026) - IGN",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qUE1Kbk9tMVhNNFNUTFJyQy1FdTMzeExNSE5pLXluNGNaMHJQbWZJM1JnSHhsUFNadUZsV1VJZk1qc3FWcUYwRm5MVmpRVVVucXZ1Z0J4T2pCR1MwMV9XU3hTRnc?oc=5",
     "summary": "Gakuran Codes (December 2026) &nbsp;&nbsp; IGN",
-    "published_at": "2026-12-25T01:48:00+00:00",
+    "published_at": "2026-12-25T17:55:31+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-11-11T05:11:55+00:00",
-    "last_changed_at": "2026-12-25T17:46:46+00:00",
-    "last_checked_at": "2026-12-25T17:46:46+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e53836dfe37ba2d0d51827d0",
@@ -8471,7 +8471,7 @@
     ],
     "first_seen_at": "2026-11-11T11:10:43+00:00",
     "last_changed_at": "2026-11-11T11:10:43+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "102afa0de509828e8e469f67",
@@ -8561,7 +8561,7 @@
     ],
     "first_seen_at": "2026-11-11T13:23:57+00:00",
     "last_changed_at": "2026-11-11T13:23:57+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "f15a6d9892172ff3cd4b6ddb",
@@ -8831,7 +8831,7 @@
     ],
     "first_seen_at": "2026-11-11T19:10:38+00:00",
     "last_changed_at": "2026-12-24T03:16:11+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "80a4f444563c90ddc2074ac5",
@@ -8846,7 +8846,7 @@
     ],
     "first_seen_at": "2026-11-11T19:10:38+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "93d726441e24bb8bf73ad1aa",
@@ -9197,7 +9197,7 @@
     ],
     "first_seen_at": "2026-11-12T05:12:23+00:00",
     "last_changed_at": "2026-12-09T00:08:22+00:00",
-    "last_checked_at": "2026-12-25T17:46:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7f462d6c4629dc5d3962e71f",
@@ -9212,7 +9212,7 @@
     ],
     "first_seen_at": "2026-11-12T05:12:23+00:00",
     "last_changed_at": "2026-11-12T05:12:23+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "077c8d115118042d1aaf0e7a",
@@ -9502,7 +9502,7 @@
     ],
     "first_seen_at": "2026-11-12T09:13:28+00:00",
     "last_changed_at": "2026-12-24T10:38:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "147c7fc0d98ae677b85440d5",
@@ -9757,7 +9757,7 @@
     ],
     "first_seen_at": "2026-11-12T19:08:35+00:00",
     "last_changed_at": "2026-11-12T19:08:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5342783d8bd207a58e1d6c4e",
@@ -9817,7 +9817,7 @@
     ],
     "first_seen_at": "2026-11-12T22:56:37+00:00",
     "last_changed_at": "2026-12-23T22:57:28+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "37ae99ea15965d5b0d6578c7",
@@ -10738,7 +10738,7 @@
     ],
     "first_seen_at": "2026-11-13T17:58:43+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "484d59572fc14315f59f7171",
@@ -11224,7 +11224,7 @@
     ],
     "first_seen_at": "2026-11-14T09:04:47+00:00",
     "last_changed_at": "2026-11-14T09:04:47+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e4760d308927bf5ac03b5f92",
@@ -11703,13 +11703,13 @@
     "title": "Blue Lock Rivals Codes (December 2026) - Beebom",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uWHI4aHg5WmhCakNCYTJVWC15cDh4NWwzUWE5MXk1RHNkaGs2ZzF2U2k1QkRIdkt3Nm8tYUZfaVBqbmxuWWlYN3lQblN3clZja3NzcNIBWkFVX3lxTE95Uk1fcE9ueW43c3hBaGo3MGlLeTZ1SDVvaVVIbEEtY0ZnZy1kNzJnc0VacVpCZlJzR25EVHRiandWYjRfZmFKVDFfZDRsbU5ORWVlSXVPNjFvUQ?oc=5",
     "summary": "Blue Lock Rivals Codes (December 2026) &nbsp;&nbsp; Beebom",
-    "published_at": "2026-12-19T18:28:29+00:00",
+    "published_at": "2026-12-24T00:41:00+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-11-15T09:57:00+00:00",
-    "last_changed_at": "2026-12-21T18:58:47+00:00",
-    "last_checked_at": "2026-12-21T18:58:47+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "bf4439d6bbb83f50f9df6b6b",
@@ -11814,7 +11814,7 @@
     ],
     "first_seen_at": "2026-11-15T15:51:34+00:00",
     "last_changed_at": "2026-11-21T02:57:57+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "59aa39c67855fe4e93f0bfaf",
@@ -11934,7 +11934,7 @@
     ],
     "first_seen_at": "2026-11-16T01:36:10+00:00",
     "last_changed_at": "2026-12-24T22:56:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "27cef9b8e650ef391194b78d",
@@ -11964,7 +11964,7 @@
     ],
     "first_seen_at": "2026-11-16T03:08:31+00:00",
     "last_changed_at": "2026-11-16T03:08:31+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "ff8a177a58926770f6c0cc4a",
@@ -12407,7 +12407,7 @@
     ],
     "first_seen_at": "2026-11-16T20:59:42+00:00",
     "last_changed_at": "2026-11-16T20:59:42+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "746f876b2e3f8429a536e965",
@@ -12422,7 +12422,7 @@
     ],
     "first_seen_at": "2026-11-16T20:59:42+00:00",
     "last_changed_at": "2026-11-16T20:59:42+00:00",
-    "last_checked_at": "2026-12-21T08:56:21+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "55a02a4bfb7fd8780313c50a",
@@ -12743,7 +12743,7 @@
     ],
     "first_seen_at": "2026-11-17T09:15:08+00:00",
     "last_changed_at": "2026-11-17T09:15:08+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "709cc2a508290f43e2fb5930",
@@ -12758,7 +12758,7 @@
     ],
     "first_seen_at": "2026-11-17T09:15:08+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "722a307f4ef0a778eaef8fca",
@@ -13103,7 +13103,7 @@
     ],
     "first_seen_at": "2026-11-17T21:02:16+00:00",
     "last_changed_at": "2026-12-25T17:46:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c7d1b153454c00a8643312b4",
@@ -13500,7 +13500,7 @@
     ],
     "first_seen_at": "2026-11-18T10:16:52+00:00",
     "last_changed_at": "2026-12-02T21:19:59+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "25fbfa6fbcce7521e0cd14db",
@@ -13860,7 +13860,7 @@
     ],
     "first_seen_at": "2026-11-18T21:05:08+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "ee78cf02fc01d41e0a64a468",
@@ -14902,7 +14902,7 @@
     ],
     "first_seen_at": "2026-11-19T20:16:21+00:00",
     "last_changed_at": "2026-11-19T20:16:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "1bbaccccdea251f16b513d58",
@@ -14917,7 +14917,7 @@
     ],
     "first_seen_at": "2026-11-19T20:16:21+00:00",
     "last_changed_at": "2026-11-19T20:16:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7395c5cd7785083e4ffc3287",
@@ -14932,7 +14932,7 @@
     ],
     "first_seen_at": "2026-11-19T20:16:21+00:00",
     "last_changed_at": "2026-11-19T20:16:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e12e91686f78794a61674ce7",
@@ -15022,7 +15022,7 @@
     ],
     "first_seen_at": "2026-11-19T20:16:21+00:00",
     "last_changed_at": "2026-11-19T20:16:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3f676065532806e74f7b816a",
@@ -15037,7 +15037,7 @@
     ],
     "first_seen_at": "2026-11-19T20:16:21+00:00",
     "last_changed_at": "2026-11-19T20:16:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "09c7fea900d6f8e5edd067d4",
@@ -15187,7 +15187,7 @@
     ],
     "first_seen_at": "2026-11-19T22:00:23+00:00",
     "last_changed_at": "2026-11-19T22:00:23+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a99d9bcb67121f88ee47437e",
@@ -15271,13 +15271,13 @@
     "title": "Anthropic takes steps to block Claude from reverse-engineering video games - Mashable",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0V2cUVWOVl0eFNNN0tEVjluRlliOHR0MkVQbXdWaERXUzhTSFZfend2OTVmZldaT3k0b3pINTlacGEtdmNXV243bnZUbXFqVW1sZ3ZnT2t2REdyaENNOEJuS3ZlV3VwbGhxZEZnYTJKa2NlOHRTd1RubTZuVlA2bElhQ24yS2VvLWV6MlBMU0RnOU9nSGRjaXhQNG9DVmly?oc=5",
     "summary": "Anthropic takes steps to block Claude from reverse-engineering video games &nbsp;&nbsp; Mashable",
-    "published_at": "2026-10-31T07:00:00+00:00",
+    "published_at": "2026-10-31T14:42:38+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-11-19T23:54:54+00:00",
-    "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "65f53dc65c26f40e2b12fdda",
@@ -15569,7 +15569,7 @@
     ],
     "first_seen_at": "2026-11-20T04:06:14+00:00",
     "last_changed_at": "2026-12-22T16:47:25+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7058cf4dbfbfd1e6b3513346",
@@ -15825,7 +15825,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e85e902393513bf85022cc07",
@@ -15840,7 +15840,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b443095c5a1d9c33a727ca59",
@@ -15960,7 +15960,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3121c3a4292c02b367780ced",
@@ -16020,7 +16020,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "79f1d2e95e7e4021aaad4120",
@@ -16035,7 +16035,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "6658b798f0ec08f9fd36116e",
@@ -16050,7 +16050,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3c2c10782780d75d2f0d6ed2",
@@ -16065,7 +16065,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-25T03:08:31+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "0a9ec93f79d7814fa2392052",
@@ -16096,7 +16096,7 @@
     ],
     "first_seen_at": "2026-11-20T05:14:02+00:00",
     "last_changed_at": "2026-11-20T05:14:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "fef69d56bb517dd658a29709",
@@ -16181,13 +16181,13 @@
     "title": "Anime Crusaders X Codes (December 2026) - Beebom",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56Ym4yQ2dqVG9RMDdTWkhwQUJoQkpnUl9QQ2dXd19PRmJfZlhqT1hvdGRUY0JFUU5EOV9YR3pmblBWQjRaSTRERXE4R1E5TlpFSXRZ0gFYQVVfeXFMUHhEMGZrdW12N3NrbmwwbW1MR0M1QjBzTFB3RTZFc0RVSkI1cjRnUFlWQng5NXlwSm9DV3BBZ1prTmg3X2haN1JKRFB6djNJU2xfMDBvYnRBQQ?oc=5",
     "summary": "Anime Crusaders X Codes (December 2026) &nbsp;&nbsp; Beebom",
-    "published_at": "2026-12-19T03:03:57+00:00",
+    "published_at": "2026-12-24T13:20:07+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-11-20T10:17:58+00:00",
-    "last_changed_at": "2026-12-21T18:58:47+00:00",
-    "last_checked_at": "2026-12-21T18:58:47+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "2b52518bd7eee29c7fad9409",
@@ -17399,7 +17399,7 @@
     ],
     "first_seen_at": "2026-11-22T09:57:44+00:00",
     "last_changed_at": "2026-11-22T09:57:44+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4e3a919d1ddbaa66f12a12b7",
@@ -17414,7 +17414,7 @@
     ],
     "first_seen_at": "2026-11-22T09:57:44+00:00",
     "last_changed_at": "2026-11-22T09:57:44+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a78e7173eaabb897e60cedd9",
@@ -17854,7 +17854,7 @@
     ],
     "first_seen_at": "2026-11-23T04:22:00+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "00607af8758207630471d385",
@@ -17895,13 +17895,13 @@
     "title": "Volleyball: Spike Evolved! Codes (December 2026) - Volleyball: Spike Evolved! [Roblox] Guide - IGN",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOel9iZXkzSHhlYVZ5VzRYOUtGY3BDaGZVRExGMW50RGNZTkk1WXNIcEwzcmZHSHVQLURtX0RDbGR4SVg1NEc2b29hVU4wZzk3OHVBVG1rRTlZR1N1R2pyU3lQSG5RYk51dmNlTkNZTm1JUl9DV3ZoemptZTF0Uld0Y0Ffc1J6eHpnVmZLVDJXSnozUFA2?oc=5",
     "summary": "Volleyball: Spike Evolved! Codes (December 2026) - Volleyball: Spike Evolved! [Roblox] Guide &nbsp;&nbsp; IGN",
-    "published_at": "2026-12-25T01:48:00+00:00",
+    "published_at": "2026-12-25T17:55:56+00:00",
     "tags": [
       "攻略"
     ],
     "first_seen_at": "2026-11-23T12:06:05+00:00",
-    "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-25T17:46:46+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "35678e6654edab2f11a33139",
@@ -18779,7 +18779,7 @@
     ],
     "first_seen_at": "2026-11-24T23:08:17+00:00",
     "last_changed_at": "2026-11-24T23:08:17+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "d171c8a700697dd5ca5b7099",
@@ -19690,7 +19690,7 @@
     ],
     "first_seen_at": "2026-11-26T04:17:29+00:00",
     "last_changed_at": "2026-11-26T04:17:29+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a0a9ad95801a0737936a2ea3",
@@ -19976,7 +19976,7 @@
     ],
     "first_seen_at": "2026-11-26T15:16:14+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4a1011aa2341be1b0e6060ac",
@@ -20494,7 +20494,7 @@
     ],
     "first_seen_at": "2026-11-27T12:08:49+00:00",
     "last_changed_at": "2026-11-27T12:08:49+00:00",
-    "last_checked_at": "2026-12-13T07:37:01+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c36de2aa0d2524b8044ee995",
@@ -20539,7 +20539,7 @@
     ],
     "first_seen_at": "2026-11-27T16:17:48+00:00",
     "last_changed_at": "2026-11-27T16:17:48+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "d3994cbeeeb31608eb681653",
@@ -20644,7 +20644,7 @@
     ],
     "first_seen_at": "2026-11-27T19:12:08+00:00",
     "last_changed_at": "2026-11-27T19:12:08+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3472bc512467a7a4d19cf0a9",
@@ -20659,7 +20659,7 @@
     ],
     "first_seen_at": "2026-11-27T20:10:38+00:00",
     "last_changed_at": "2026-11-27T20:10:38+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b7c918576b8fe0b1831ae78b",
@@ -20950,7 +20950,7 @@
     ],
     "first_seen_at": "2026-11-28T10:59:54+00:00",
     "last_changed_at": "2026-11-28T10:59:54+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "9c4db5779cddbad0def0831d",
@@ -21195,7 +21195,7 @@
     ],
     "first_seen_at": "2026-11-29T10:03:47+00:00",
     "last_changed_at": "2026-11-29T10:03:47+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "16ce20a86f91577ec6ca580f",
@@ -21225,7 +21225,7 @@
     ],
     "first_seen_at": "2026-11-29T10:03:47+00:00",
     "last_changed_at": "2026-11-29T10:03:47+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "263d43b043bcbde61203c9c4",
@@ -21255,7 +21255,7 @@
     ],
     "first_seen_at": "2026-11-29T13:14:35+00:00",
     "last_changed_at": "2026-11-29T13:14:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "1de28e592ca84409d9cb6645",
@@ -21756,7 +21756,7 @@
     ],
     "first_seen_at": "2026-11-30T23:25:06+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "f15e7f7a8ea67f17a84f2eaf",
@@ -22048,7 +22048,7 @@
     ],
     "first_seen_at": "2026-12-01T09:56:42+00:00",
     "last_changed_at": "2026-12-24T22:56:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "347898bfb05d7f36333eddfd",
@@ -22064,7 +22064,7 @@
     ],
     "first_seen_at": "2026-12-01T12:27:46+00:00",
     "last_changed_at": "2026-12-18T09:38:08+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e77ba4b577f51e9c02d887c8",
@@ -22412,7 +22412,7 @@
     ],
     "first_seen_at": "2026-12-02T03:31:03+00:00",
     "last_changed_at": "2026-12-02T03:31:03+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5ccec4ed70988819df7c4764",
@@ -22566,7 +22566,7 @@
     ],
     "first_seen_at": "2026-12-02T11:27:28+00:00",
     "last_changed_at": "2026-12-15T11:28:31+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "679c02c43a8d0363e5672ddc",
@@ -22680,13 +22680,13 @@
     "title": "'Portal 2' source code leaked, including code from canceled 'Half-Life 2: Episode 3' - Mashable",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IMzJ3NW5DbWl0Y3pjUFAwSlUyX0U1bXFNRTFLaC1VTXQ2Y2hSR0dEODllcGpObG54M3ZpdVlJNjhPcXR1OEQzRHI2dDVtRFRBeVdkdjZDb3I5Ym9sUUlGVVpJSE5LbFIyTnlYYXJ0Z0dId185SWxXVFR4aw?oc=5",
     "summary": "'Portal 2' source code leaked, including code from canceled 'Half-Life 2: Episode 3' &nbsp;&nbsp; Mashable",
-    "published_at": "2026-12-01T08:00:00+00:00",
+    "published_at": "2026-12-01T22:39:50+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-12-02T14:27:28+00:00",
-    "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "2ba8bc2d77e03846c4527e8e",
@@ -22710,13 +22710,13 @@
     "title": "『アイアンマン』新作ゲーム、突然の続報。予告映像が12月4日に公開 - ファミ通",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjWTNJS2g2TzhFZ0lDOGFwbnNSWjR1NllQQW9DdkVwOVZ1VzMyc3M3RUJjN2Z3aVNsZmFYVlFobDhGZThQTkpSNXU3V3RZeVVmSHBmR2Jucw?oc=5",
     "summary": "『アイアンマン』新作ゲーム、突然の続報。予告映像が12月4日に公開 &nbsp;&nbsp; ファミ通",
-    "published_at": "2026-12-04T08:00:00+00:00",
+    "published_at": "2026-12-03T08:00:00+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-12-02T17:13:39+00:00",
-    "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5b2091f732d9f87efcc460d5",
@@ -23128,7 +23128,7 @@
     ],
     "first_seen_at": "2026-12-03T08:47:36+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "d0f66dd076ddc5056e70b17f",
@@ -23173,7 +23173,7 @@
     ],
     "first_seen_at": "2026-12-03T11:34:03+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "720cb4c94ba56d45945e65d1",
@@ -23323,7 +23323,7 @@
     ],
     "first_seen_at": "2026-12-03T14:30:14+00:00",
     "last_changed_at": "2026-12-03T14:30:14+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "d43f125b62f9d50ec037a0a6",
@@ -24397,7 +24397,7 @@
     ],
     "first_seen_at": "2026-12-06T15:58:29+00:00",
     "last_changed_at": "2026-12-17T13:07:32+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7c5453c4a42897b04fd1cf69",
@@ -24457,7 +24457,7 @@
     ],
     "first_seen_at": "2026-12-07T01:52:39+00:00",
     "last_changed_at": "2026-12-17T22:49:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "ac5644d06d2eb181fd2dd8c0",
@@ -24642,7 +24642,7 @@
     ],
     "first_seen_at": "2026-12-08T02:01:31+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "6325e28d2bcea705b19862de",
@@ -24827,7 +24827,7 @@
     ],
     "first_seen_at": "2026-12-08T13:15:06+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4bda0094cc74eb8173389a70",
@@ -25009,7 +25009,7 @@
     ],
     "first_seen_at": "2026-12-09T00:08:22+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5f0b6a0423befbfc0b4cf2d7",
@@ -25039,7 +25039,7 @@
     ],
     "first_seen_at": "2026-12-09T00:08:22+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "907845ac059e900186f717ce",
@@ -25257,7 +25257,7 @@
     ],
     "first_seen_at": "2026-12-10T03:03:49+00:00",
     "last_changed_at": "2026-12-18T02:20:40+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "fda10d0b744a87bded46d421",
@@ -25362,7 +25362,7 @@
     ],
     "first_seen_at": "2026-12-10T03:03:49+00:00",
     "last_changed_at": "2026-12-19T17:38:59+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4f40de0c842397b7de43784e",
@@ -25377,7 +25377,7 @@
     ],
     "first_seen_at": "2026-12-10T03:03:49+00:00",
     "last_changed_at": "2026-12-18T20:35:49+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e8476c894f79cf17b16cead8",
@@ -25475,7 +25475,7 @@
     ],
     "first_seen_at": "2026-12-10T18:13:53+00:00",
     "last_changed_at": "2026-12-23T02:22:05+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "2e9aed4502ed14e939bc3937",
@@ -25598,7 +25598,7 @@
     ],
     "first_seen_at": "2026-12-11T09:16:07+00:00",
     "last_changed_at": "2026-12-19T17:38:59+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "8f937ee885e9972c4f89e3a1",
@@ -25613,7 +25613,7 @@
     ],
     "first_seen_at": "2026-12-11T09:16:07+00:00",
     "last_changed_at": "2026-12-20T06:21:31+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "6763f59b217e45423aa7f672",
@@ -25628,7 +25628,7 @@
     ],
     "first_seen_at": "2026-12-11T09:16:07+00:00",
     "last_changed_at": "2026-12-16T23:27:28+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "1af2fba74afdfaa6612850b7",
@@ -25643,7 +25643,7 @@
     ],
     "first_seen_at": "2026-12-11T09:16:07+00:00",
     "last_changed_at": "2026-12-19T17:38:59+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "68b2ac30f647ac749851afcf",
@@ -25688,7 +25688,7 @@
     ],
     "first_seen_at": "2026-12-11T09:16:07+00:00",
     "last_changed_at": "2026-12-11T09:16:07+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "550c0e9eb6c93b26bc7e6c9f",
@@ -25703,7 +25703,7 @@
     ],
     "first_seen_at": "2026-12-11T09:16:07+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "d0aa3d6d5e6265b7eed58c29",
@@ -25830,7 +25830,7 @@
     ],
     "first_seen_at": "2026-12-12T02:35:25+00:00",
     "last_changed_at": "2026-12-22T01:26:52+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "162f9735d079f0be8349bb48",
@@ -25839,13 +25839,13 @@
     "title": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。 - Nintendo",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVEI0eWpJS1llaEYxM1pheXdCOVhvT3hHY0s5bFNlck5OU1J6d3RETjFhNVNncmRCQWJvNWQ1U1pwZm1oX3A0WmZYTG5uWHdJQU9Dc2l5aDZDajdJam9UbWpxMUY3aDk2WUI3ZU1rcll2elpBcS1RTnVFV0lENjduX3FNWS1UQQ?oc=5",
     "summary": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。 &nbsp;&nbsp; Nintendo",
-    "published_at": "2026-12-11T09:11:55+00:00",
+    "published_at": "2026-12-11T08:00:00+00:00",
     "tags": [
       "上市情報"
     ],
     "first_seen_at": "2026-12-12T02:35:25+00:00",
-    "last_changed_at": "2026-12-12T02:35:25+00:00",
-    "last_checked_at": "2026-12-14T14:08:26+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "6b1857472f51b85d2ab5f17b",
@@ -25997,7 +25997,7 @@
     ],
     "first_seen_at": "2026-12-12T02:35:25+00:00",
     "last_changed_at": "2026-12-22T08:55:58+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "376dd43b1c715bd498294d8e",
@@ -26197,7 +26197,7 @@
     ],
     "first_seen_at": "2026-12-12T18:15:53+00:00",
     "last_changed_at": "2026-12-19T12:18:27+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "da66c353d874245cadc71884",
@@ -26212,7 +26212,7 @@
     ],
     "first_seen_at": "2026-12-12T18:15:53+00:00",
     "last_changed_at": "2026-12-12T18:15:53+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e1405b6c09d5fb9804334ff9",
@@ -26258,7 +26258,7 @@
     ],
     "first_seen_at": "2026-12-13T07:37:01+00:00",
     "last_changed_at": "2026-12-13T07:37:01+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "8484e00307cb38ecba83b462",
@@ -26303,7 +26303,7 @@
     ],
     "first_seen_at": "2026-12-13T07:37:01+00:00",
     "last_changed_at": "2026-12-22T01:26:52+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "9c2557746f5e663937a73394",
@@ -26379,7 +26379,7 @@
     ],
     "first_seen_at": "2026-12-13T23:49:23+00:00",
     "last_changed_at": "2026-12-13T23:49:23+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4538acde2d2fc8135bc2aed7",
@@ -26694,7 +26694,7 @@
     ],
     "first_seen_at": "2026-12-15T11:28:31+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a124d7b3cab9575c47a998d5",
@@ -26851,7 +26851,7 @@
     ],
     "first_seen_at": "2026-12-16T05:57:32+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "863ecadcbc7ac5a1e5c9822d",
@@ -26866,7 +26866,7 @@
     ],
     "first_seen_at": "2026-12-16T05:57:32+00:00",
     "last_changed_at": "2026-12-24T22:56:21+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "67daf69be6319b3787dfe38d",
@@ -27085,7 +27085,7 @@
     ],
     "first_seen_at": "2026-12-16T23:27:28+00:00",
     "last_changed_at": "2026-12-22T16:47:25+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "04d85ed0de9580db12992ef9",
@@ -27205,7 +27205,7 @@
     ],
     "first_seen_at": "2026-12-16T23:27:28+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "6a9da2b3c9b3637efa2b44dc",
@@ -27311,7 +27311,7 @@
     ],
     "first_seen_at": "2026-12-16T23:27:28+00:00",
     "last_changed_at": "2026-12-24T03:16:11+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "607e9f07ae3ee7c19736fa2e",
@@ -27326,7 +27326,7 @@
     ],
     "first_seen_at": "2026-12-16T23:27:28+00:00",
     "last_changed_at": "2026-12-16T23:27:28+00:00",
-    "last_checked_at": "2026-12-20T13:20:44+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "94baa80c5fe277d88405897a",
@@ -27356,7 +27356,7 @@
     ],
     "first_seen_at": "2026-12-17T13:07:32+00:00",
     "last_changed_at": "2026-12-17T13:07:32+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "ba76703dadeaf42433805249",
@@ -27386,7 +27386,7 @@
     ],
     "first_seen_at": "2026-12-17T13:07:32+00:00",
     "last_changed_at": "2026-12-17T13:07:32+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "08cc63e72b497e45fab95b81",
@@ -27506,7 +27506,7 @@
     ],
     "first_seen_at": "2026-12-17T13:07:32+00:00",
     "last_changed_at": "2026-12-18T09:38:08+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4d30489f682c8032597f5250",
@@ -27552,7 +27552,7 @@
     ],
     "first_seen_at": "2026-12-17T13:07:32+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "de3662132857444ef36aa33f",
@@ -27612,7 +27612,7 @@
     ],
     "first_seen_at": "2026-12-17T13:07:32+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "de8d48477913bebf194b3f00",
@@ -27651,13 +27651,13 @@
     "title": "Element Arena Codes (December 2026) - Beebom",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pQWx6UWdjbU50cHJxczJJRXVNWUJNakN1eTkzWjg3cUZZNU9ldHZLUDIzTnhubzhWWUM2YjhTSUFDcU1ZTWxUa0hYeXVnTlRp0gFWQVVfeXFMTVJoMkFTMFVoWUprYzkwdmM0OTd4aFVFT2xMLVh0U2tMMjY3b2R1Tkw3S2YzTk1kbm5mRXMyTjJNR1RUWFR3VnVWZ3k5MHhQbVZtTnhuWHc?oc=5",
     "summary": "Element Arena Codes (December 2026) &nbsp;&nbsp; Beebom",
-    "published_at": "2026-12-15T02:58:35+00:00",
+    "published_at": "2026-12-24T04:11:02+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-12-17T13:07:32+00:00",
-    "last_changed_at": "2026-12-17T13:07:32+00:00",
-    "last_checked_at": "2026-12-18T02:20:40+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "01477280cf2fb07cab25bd26",
@@ -27890,7 +27890,7 @@
     ],
     "first_seen_at": "2026-12-17T18:26:46+00:00",
     "last_changed_at": "2026-12-25T17:46:46+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "9e26756738b91c3106df8bb3",
@@ -27965,7 +27965,7 @@
     ],
     "first_seen_at": "2026-12-17T18:26:46+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "41bc3a5dfa55cb7fc1c35fd1",
@@ -27996,7 +27996,7 @@
     ],
     "first_seen_at": "2026-12-17T22:49:02+00:00",
     "last_changed_at": "2026-12-25T17:46:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a1f1b215e04bfb48f4162a47",
@@ -28026,7 +28026,7 @@
     ],
     "first_seen_at": "2026-12-17T22:49:02+00:00",
     "last_changed_at": "2026-12-17T22:49:02+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a60438fcce70da3ba0c3a0d5",
@@ -28196,7 +28196,7 @@
     ],
     "first_seen_at": "2026-12-18T09:38:08+00:00",
     "last_changed_at": "2026-12-18T09:38:08+00:00",
-    "last_checked_at": "2026-12-25T10:35:12+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a705d6df7476b956a92ff028",
@@ -28211,7 +28211,7 @@
     ],
     "first_seen_at": "2026-12-18T09:38:08+00:00",
     "last_changed_at": "2026-12-18T09:38:08+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a8ad70f04c08d4c7b7bf38c4",
@@ -28241,7 +28241,7 @@
     ],
     "first_seen_at": "2026-12-18T09:38:08+00:00",
     "last_changed_at": "2026-12-18T09:38:08+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5a9fc2f7483669bf2b39a7bc",
@@ -28331,7 +28331,7 @@
     ],
     "first_seen_at": "2026-12-18T09:38:08+00:00",
     "last_changed_at": "2026-12-19T17:38:59+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "f2824b020b2b725f96d41ff3",
@@ -28362,7 +28362,7 @@
     ],
     "first_seen_at": "2026-12-18T09:38:08+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "43820a5ec50194e1309ef284",
@@ -28498,7 +28498,7 @@
     ],
     "first_seen_at": "2026-12-18T16:15:31+00:00",
     "last_changed_at": "2026-12-18T16:15:31+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "2cb97b289a7328ae22ac4094",
@@ -28567,13 +28567,13 @@
     "title": "Shinobi Origins codes December 2026 - Eurogamer.net",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mVS1TbWN5eFlpdEkzTWdUOUxFYzZwMTNoM19nVjJwYkxGd0RIdWkyRWtOaHdEVkJtX1pvLXJUcWIxczRhdnJqblVqaHI1WDZlekFhVmxEYWs1bVk?oc=5",
     "summary": "Shinobi Origins codes December 2026 &nbsp;&nbsp; Eurogamer.net",
-    "published_at": "2026-12-24T09:18:30+00:00",
+    "published_at": "2026-12-25T22:11:50+00:00",
     "tags": [
       "一般情報"
     ],
     "first_seen_at": "2026-12-18T16:15:31+00:00",
-    "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "f3ece4ace602617d8d4a60b2",
@@ -28783,7 +28783,7 @@
     ],
     "first_seen_at": "2026-12-19T12:18:27+00:00",
     "last_changed_at": "2026-12-19T12:18:27+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3a5416baf261d7aa1c7d1812",
@@ -28923,7 +28923,7 @@
     ],
     "first_seen_at": "2026-12-19T17:38:59+00:00",
     "last_changed_at": "2026-12-19T17:38:59+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "904dabcacba08e0ad8fcbf06",
@@ -28998,7 +28998,7 @@
     ],
     "first_seen_at": "2026-12-20T00:58:53+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a5e81fc0ca7611506050a2a9",
@@ -29092,7 +29092,7 @@
     ],
     "first_seen_at": "2026-12-20T13:20:44+00:00",
     "last_changed_at": "2026-12-20T13:20:44+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "821768783ddbc485bd8c83d7",
@@ -29107,7 +29107,7 @@
     ],
     "first_seen_at": "2026-12-20T13:20:44+00:00",
     "last_changed_at": "2026-12-20T13:20:44+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "150857e83ac3bdca58119a79",
@@ -29185,7 +29185,7 @@
     ],
     "first_seen_at": "2026-12-20T18:24:08+00:00",
     "last_changed_at": "2026-12-20T18:24:08+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "0cc9d092949ecd265ddbe5b5",
@@ -29230,7 +29230,7 @@
     ],
     "first_seen_at": "2026-12-20T22:25:07+00:00",
     "last_changed_at": "2026-12-20T22:25:07+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "49a9c93a29d9dabcfd9128e6",
@@ -29260,7 +29260,7 @@
     ],
     "first_seen_at": "2026-12-20T22:25:07+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "13e1e885e1084f6a6d0caeeb",
@@ -29320,7 +29320,7 @@
     ],
     "first_seen_at": "2026-12-21T02:06:56+00:00",
     "last_changed_at": "2026-12-24T03:16:11+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5ff3e3270ae9ba7702ebbd8b",
@@ -29399,7 +29399,7 @@
     ],
     "first_seen_at": "2026-12-21T08:56:21+00:00",
     "last_changed_at": "2026-12-21T08:56:21+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5e7eb851b85124b916a53ffb",
@@ -29414,7 +29414,7 @@
     ],
     "first_seen_at": "2026-12-21T08:56:21+00:00",
     "last_changed_at": "2026-12-24T03:16:11+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "44f03d406a7def9e66d70c3d",
@@ -29429,7 +29429,7 @@
     ],
     "first_seen_at": "2026-12-21T08:56:21+00:00",
     "last_changed_at": "2026-12-21T08:56:21+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "549ed0d8fe6e889ac8b258f9",
@@ -29474,7 +29474,7 @@
     ],
     "first_seen_at": "2026-12-21T08:56:21+00:00",
     "last_changed_at": "2026-12-21T08:56:21+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "1cfaaf04f97b9c0de181a99f",
@@ -29703,7 +29703,7 @@
     ],
     "first_seen_at": "2026-12-22T08:55:58+00:00",
     "last_changed_at": "2026-12-22T08:55:58+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3552eba389cb0d3767899efb",
@@ -29808,7 +29808,7 @@
     ],
     "first_seen_at": "2026-12-22T08:55:58+00:00",
     "last_changed_at": "2026-12-24T03:16:11+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "cf8ab37aa91e9eef1f86c4fc",
@@ -29885,7 +29885,7 @@
     ],
     "first_seen_at": "2026-12-22T16:47:25+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "23e5399beaf49e269d96bfe0",
@@ -30005,7 +30005,7 @@
     ],
     "first_seen_at": "2026-12-23T02:22:05+00:00",
     "last_changed_at": "2026-12-23T02:22:05+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "192080858d35316c468fae11",
@@ -30160,7 +30160,7 @@
     ],
     "first_seen_at": "2026-12-23T10:01:45+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "0c7881836fa540c895b97dac",
@@ -30191,7 +30191,7 @@
     ],
     "first_seen_at": "2026-12-23T17:18:39+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "761f0cd9e613de89f9b78042",
@@ -30206,7 +30206,7 @@
     ],
     "first_seen_at": "2026-12-23T17:18:39+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b7f352583322660f51f330b7",
@@ -30266,7 +30266,7 @@
     ],
     "first_seen_at": "2026-12-23T17:18:39+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-23T22:57:28+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "3c9c308b955521feb325cdfc",
@@ -30281,7 +30281,7 @@
     ],
     "first_seen_at": "2026-12-23T17:18:39+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c65c8a185e4288ba6e48c637",
@@ -30311,7 +30311,7 @@
     ],
     "first_seen_at": "2026-12-23T17:18:39+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b387c58ccc6f9a141aecd052",
@@ -30326,7 +30326,7 @@
     ],
     "first_seen_at": "2026-12-23T17:18:39+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "1490ed6d16e05e9aeebfe6a8",
@@ -30386,7 +30386,7 @@
     ],
     "first_seen_at": "2026-12-23T17:18:39+00:00",
     "last_changed_at": "2026-12-23T17:18:39+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "bac89efec7872c54d1a2c8f3",
@@ -30416,7 +30416,7 @@
     ],
     "first_seen_at": "2026-12-23T22:57:28+00:00",
     "last_changed_at": "2026-12-23T22:57:28+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "8f489f47cb5a564c19bf22f1",
@@ -30461,7 +30461,7 @@
     ],
     "first_seen_at": "2026-12-23T22:57:28+00:00",
     "last_changed_at": "2026-12-23T22:57:28+00:00",
-    "last_checked_at": "2026-12-24T17:45:24+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "0802ce64fd1dcbc3bf6a8679",
@@ -30476,7 +30476,7 @@
     ],
     "first_seen_at": "2026-12-24T03:16:11+00:00",
     "last_changed_at": "2026-12-24T03:16:11+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "967f02ac4e59861d96464616",
@@ -30566,7 +30566,7 @@
     ],
     "first_seen_at": "2026-12-24T10:38:35+00:00",
     "last_changed_at": "2026-12-24T10:38:35+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "5e173c408077dfb081188fcb",
@@ -30612,7 +30612,7 @@
     ],
     "first_seen_at": "2026-12-24T10:38:35+00:00",
     "last_changed_at": "2026-12-24T10:38:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c888955cf29c3319d992de0d",
@@ -30628,7 +30628,7 @@
     ],
     "first_seen_at": "2026-12-24T10:38:35+00:00",
     "last_changed_at": "2026-12-24T10:38:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "edfe341d64f0c58d402c0b71",
@@ -30644,7 +30644,7 @@
     ],
     "first_seen_at": "2026-12-24T10:38:35+00:00",
     "last_changed_at": "2026-12-24T10:38:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "379b28778b883ff87208aefc",
@@ -30660,7 +30660,7 @@
     ],
     "first_seen_at": "2026-12-24T10:38:35+00:00",
     "last_changed_at": "2026-12-24T10:38:35+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "0bb64341fcd6f42f0e873393",
@@ -30708,7 +30708,7 @@
     ],
     "first_seen_at": "2026-12-24T17:45:24+00:00",
     "last_changed_at": "2026-12-24T17:45:24+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "0b51fc659506e19eb1b6d3bf",
@@ -30768,7 +30768,7 @@
     ],
     "first_seen_at": "2026-12-24T22:56:21+00:00",
     "last_changed_at": "2026-12-24T22:56:21+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "1d2bd4a8dbafaf5c6608adb7",
@@ -30783,7 +30783,7 @@
     ],
     "first_seen_at": "2026-12-24T22:56:21+00:00",
     "last_changed_at": "2026-12-24T22:56:21+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c0a91e63e6a507ca5531198a",
@@ -30798,7 +30798,7 @@
     ],
     "first_seen_at": "2026-12-24T22:56:21+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "4ba66395c15b15655dd5029a",
@@ -30828,7 +30828,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7e8d35dbadf8b321cd0900a6",
@@ -30843,7 +30843,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-25T22:56:37+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c7071facabd3f189367103d0",
@@ -30858,7 +30858,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "7c64af7d4ccd5c6b2cb8bc19",
@@ -30874,7 +30874,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "a5b18e87beb493b291ee92de",
@@ -30890,7 +30890,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "b1ed454e99dd665f9a88f64d",
@@ -30906,7 +30906,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "75bcb8a9be1263516b6b0204",
@@ -30923,7 +30923,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "82b81f56acd20fb9ab486a76",
@@ -30939,7 +30939,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "ba253aa2c8cf9605ca99b772",
@@ -30955,7 +30955,7 @@
     ],
     "first_seen_at": "2026-12-25T10:35:12+00:00",
     "last_changed_at": "2026-12-25T10:35:12+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "c3c34f05f524acd9d449a374",
@@ -30985,7 +30985,7 @@
     ],
     "first_seen_at": "2026-12-25T17:46:46+00:00",
     "last_changed_at": "2026-12-25T17:46:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "9d24f941345c2e36bc4ca863",
@@ -31000,7 +31000,7 @@
     ],
     "first_seen_at": "2026-12-25T17:46:46+00:00",
     "last_changed_at": "2026-12-25T17:46:46+00:00",
-    "last_checked_at": "2026-12-25T17:46:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "6fa5e4da83d3c702de8e53da",
@@ -31015,7 +31015,7 @@
     ],
     "first_seen_at": "2026-12-25T22:56:37+00:00",
     "last_changed_at": "2026-12-25T22:56:37+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "840ae7402ab394fb70c1b125",
@@ -31075,7 +31075,7 @@
     ],
     "first_seen_at": "2026-12-26T03:01:46+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "ef650487a7a790b0a49231ae",
@@ -31090,7 +31090,7 @@
     ],
     "first_seen_at": "2026-12-26T03:01:46+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "e5c760d393a9f89ab2bede36",
@@ -31106,7 +31106,7 @@
     ],
     "first_seen_at": "2026-12-26T03:01:46+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "97f3dc2c4dd1977d69f86769",
@@ -31122,7 +31122,7 @@
     ],
     "first_seen_at": "2026-12-26T03:01:46+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "2261af47e7c0f9d364969f68",
@@ -31138,7 +31138,7 @@
     ],
     "first_seen_at": "2026-12-26T03:01:46+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   },
   {
     "id": "ab65710b9f2512366be83360",
@@ -31154,6 +31154,37 @@
     ],
     "first_seen_at": "2026-12-26T03:01:46+00:00",
     "last_changed_at": "2026-12-26T03:01:46+00:00",
-    "last_checked_at": "2026-12-26T03:01:46+00:00"
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
+  },
+  {
+    "id": "be9334c82bdbf4d577d5b407",
+    "source": "Google News",
+    "region": "台灣",
+    "title": "「決勝時刻」新作以北韓入侵南韓為背景上市即登銷售榜首| 世界萬象| 全球 - UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53cnJEblZuY21qZC1oTVRmZ0U4eEs5NEZJSmdpRDVIbGJDd09VTTJRMVotSEsySVZPdWpjYnJCOURlWnZoY0wxWnYtUW5RRlkz?oc=5",
+    "summary": "「決勝時刻」新作以北韓入侵南韓為背景上市即登銷售榜首| 世界萬象| 全球 &nbsp;&nbsp; UDN",
+    "published_at": "2026-10-25T07:00:00+00:00",
+    "tags": [
+      "上市情報"
+    ],
+    "first_seen_at": "2026-12-26T10:00:23+00:00",
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
+  },
+  {
+    "id": "c80cea13a4dcd53c232e63bf",
+    "source": "YouTube: UCOCtiyIH-Dt00Ntv-WqPgfw",
+    "region": "全球",
+    "title": "《聖鬥士星矢EX》# 781 假日福利序號支援 | 非官方回答~留言傳聲公布 | 遠古戰場 本周對手\"長手族\" | 銀河爭霸 第二天 白銀組戰況 | 時空亂鬥 第三天 戰報+歡樂轉盤",
+    "url": "https://www.youtube.com/watch?v=Foh28mwVxNw",
+    "summary": "►► 訂閱我 → https://reurl.cc/aQZql\n►► 聯絡我 → finalhamu@gmail.com\n►► 個人網站 → https://sites.google.com/view/finalhamu/\n►► Discord 邀請連結→  https://discord.gg/eXMNEPpZqw\n喜歡哈姆遊戲頻道的朋友，歡迎您的訂閱並按下小鈴鐺， \n每日至少會更新 2 - 4 部新的影片，非常感謝您的關注。 \n#聖鬥士星矢#聖鬥士星矢EX#哈姆試玩\n#小宇宙覺醒 #聖域再臨 #東映授權 #動漫手遊\n===================================================\n《聖鬥士星矢EX》是一款由東映動畫正版授權重製的3D策略卡牌手遊，遊戲力求100%還原原作的視聽體驗，配合CG級3D動畫完美重現聖域世界，全員皆可進階SSR，每個角色都能爆發小宇宙！在這裡，你將再次踏上拯救雅典娜的旅途，快約上你的夥伴，身穿聖衣，回憶當年傳奇故事，組建全新鬥士隊伍，合力贏下聖域之戰！\n\n【正版授權，全3D聖域世界】\n《聖鬥士星矢EX》由東映動畫正版授權，採用全3D建模100%復刻原作劇情、角色、戰鬥特效，帶來極致視覺感受！五小強、黃金聖鬥士、雅典娜等超40位經典角色共聚《聖鬥士星矢EX》，在這裡，你可以和經典角色一起重溫銀河戰爭擂臺賽、勇闖黃金十二宮、挑戰魔星塔等豐富戰役，開啟回憶滿滿又富有新意的聖域旅程！\n\n【突破八感，全R卡可升SSR】\n無論你的聖鬥士是青銅還是白銀，都可以參悟小宇宙真髓，突破第八感，全員皆可進階SSR！想在聖域中實現逆襲嗎，快培養你喜歡的角色，讓他們不斷進階，成為你無堅不摧的夥伴，伴你繼續探索！\n\n【重回青春，動畫原著CV助陣】\n森田成一、櫻井孝宏、小西克幸等動畫原配CV傾情獻聲，日語、國語、廣東話配音自由選擇，同時收錄多首《聖鬥士星矢》經典BGM，如「天馬座的幻想」、「地球儀」與「永遠的藍」等，用聲音的力量再現原汁原味的聖域世界，帶領各位鬥士重回《聖鬥士星矢》的時代！\n\n【自由養成，一鍵傳承資源】\n角色養成系統按照動畫精心設計，受到雅典娜加護的聖衣、一脈相承的小宇宙設定、創造宇宙的究極之力，還有為更好地戰鬥而全新設計的聖器，讓你爆發小宇宙，成為最強聖鬥士！還可以一鍵傳承角色資源，培養角色無負擔，無損養成更輕鬆！\n\n【隨心搭配，創新輕即時策略】\n《聖鬥士星矢EX》角色站位、組合的不同，都會帶來豐富的戰鬥效果，發揮你的策略潛能，擊敗強敵吧！你可以編排配隊，通過主線，再歷成為聖鬥士的崢嶸歲月，也可以試用全角色，搭配站位，挑戰黃金十二宮，最佳的策略搭配就來自你手！\n\n【聖戰再燃，CG畫面經典絕招】\n《聖鬥士星矢EX》結合原作，重現天馬流星拳、銀河星爆等經典聖鬥士大招，復刻雅典娜之驚嘆等高燃組合技，為你帶來最精彩奪目的戰鬥視覺！PVP、PVE不同戰鬥模式任你選擇，只需大招釋放，就可獲得暢爽戰鬥體驗，在《聖鬥士星矢EX》重現原作經典戰役！\n\n【禮包碼、兌換碼、虛寶碼】\nseiya666\nseiya777\nseiya888\nseiya999\nSaintSeiya\nPegasus\nSilverSaints\ngold999\nLdseiya666\nNoxseiyat666\nBlueseiya666\nsweet777\nsis777\ngoldsaints\ngold777\ngold888\nbaby777\n\n💡 官方FB - https://www.facebook.com/seiya.mover\n💡 Google ",
+    "published_at": "2026-12-26T04:38:00+00:00",
+    "tags": [
+      "兌換碼",
+      "更新公告"
+    ],
+    "first_seen_at": "2026-12-26T10:00:23+00:00",
+    "last_changed_at": "2026-12-26T10:00:23+00:00",
+    "last_checked_at": "2026-12-26T10:00:23+00:00"
   }
 ]
